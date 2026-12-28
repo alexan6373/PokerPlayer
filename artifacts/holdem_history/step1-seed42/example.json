@@ -1,0 +1,92 @@
+{
+  "source_id": "data/pluribus/100b/75.phh:action-7",
+  "forecast": {
+    "inputs": {
+      "context": "Game: 6-player NLHE. Actor seat: 4. Board: none. Pot: 150 chips. Public bets: [50, 100, 0, 0, 0, 0]. Public stacks: [9950, 9900, 10000, 10000, 10000, 10000]. Prior public actions: p3 f.",
+      "candidates": [
+        "fold",
+        "check_call",
+        "bet_raise"
+      ]
+    },
+    "history_summary": {
+      "observed_decisions": 140,
+      "counts": {
+        "fold": 61,
+        "check_call": 58,
+        "bet_raise": 21
+      },
+      "rates": {
+        "fold": 0.4357142857142857,
+        "check_call": 0.4142857142857143,
+        "bet_raise": 0.15
+      },
+      "by_street": {
+        "preflop": {
+          "observed_decisions": 78,
+          "counts": {
+            "fold": 51,
+            "check_call": 20,
+            "bet_raise": 7
+          },
+          "rates": {
+            "fold": 0.6538461538461539,
+            "check_call": 0.2564102564102564,
+            "bet_raise": 0.08974358974358974
+          }
+        },
+        "flop": {
+          "observed_decisions": 28,
+          "counts": {
+            "fold": 3,
+            "check_call": 19,
+            "bet_raise": 6
+          },
+          "rates": {
+            "fold": 0.10714285714285714,
+            "check_call": 0.6785714285714286,
+            "bet_raise": 0.21428571428571427
+          }
+        },
+        "turn": {
+          "observed_decisions": 23,
+          "counts": {
+            "fold": 5,
+            "check_call": 14,
+            "bet_raise": 4
+          },
+          "rates": {
+            "fold": 0.21739130434782608,
+            "check_call": 0.6086956521739131,
+            "bet_raise": 0.17391304347826086
+          }
+        },
+        "river": {
+          "observed_decisions": 11,
+          "counts": {
+            "fold": 2,
+            "check_call": 5,
+            "bet_raise": 4
+          },
+          "rates": {
+            "fold": 0.18181818181818182,
+            "check_call": 0.45454545454545453,
+            "bet_raise": 0.36363636363636365
+          }
+        }
+      }
+    },
+    "target_action": "fold"
+  },
+  "hero": {
+    "inputs": {
+      "context": "Game: 6-player NLHE. Hero seat: 4. Hero cards: 9d Qc. Board: none. Pot: 150 chips. Public bets: [50, 100, 0, 0, 0, 0]. Public stacks: [9950, 9900, 10000, 10000, 10000, 10000]. Prior public actions: p3 f.\nOpponent profiles from completed hands visible to the table observer:\nSeat 1: prior decisions=113; fold=63, check_call=27, bet_raise=23.\nSeat 2: prior decisions=5; fold=2, check_call=0, bet_raise=3.\nSeat 5: prior decisions=123; fold=59, check_call=36, bet_raise=28.\nSeat 6: prior decisions=123; fold=60, check_call=40, bet_raise=23.",
+      "candidates": [
+        "fold",
+        "call",
+        "raise (any legal size)"
+      ]
+    },
+    "target_action": "fold"
+  }
+}
